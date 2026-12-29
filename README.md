@@ -2,7 +2,7 @@
 
 The official website for Devil Data Science (DDS), the student data science club at Arizona State University.
 
-Created and maintained by **Camryn Miles**, President, 2026–27.
+Created and maintained by **Camryn Miles**, President, 2026–Present.
 
 ## What's on the site
 
