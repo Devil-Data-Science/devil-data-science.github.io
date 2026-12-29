@@ -85,7 +85,7 @@ h3{font-weight:700;font-size:20px;line-height:1.25}a{color:inherit}ul,ol{list-st
 <p class="lead">Both talks end with live Q&amp;A. They're in person at ASU Tempe and won't be recorded or streamed, so come be in the room.</p>
 <div class="talks">
 <article class="talk"><time datetime="2027-02-18">Feb 18</time><h3>Inside Palantir</h3><p class="meta">Thursday, 5–7 PM. Room to be announced.</p><p>How Palantir turns huge amounts of data into real decisions, what working there looks like and how your major connects to it.</p><a id="ask" href="https://docs.google.com/forms/d/e/1FAIpQLSfxI4-Jwutn0GvHsZnIKt9v9p2ejgOnTkx4Hw62oedgV5LL0g/viewform">Send a question by Jan 8</a></article>
-<article class="talk"><time datetime="2027-04-01">Apr 1</time><h3>From biology to Lockheed Martin</h3><p class="meta">Thursday evening. Time and room to be announced.</p><p>A senior DevSecOps engineer on going from a biology degree to self-taught cybersecurity, and how students in any major can break in.</p></article>
+<article class="talk"><time datetime="2027-04-01">Apr 1</time><h3>From biology to Lockheed Martin</h3><p class="meta">Thursday evening. Time and room to be announced.</p><p>A senior DevSecOps engineer on going from a biology degree to self-taught cybersecurity, and how students in any major can break in.</p><a id="ask2" href="https://docs.google.com/forms/d/e/1FAIpQLSdNev9skaseXn936gom6_6Fz4RyUvrrz0bv6rhSXXKZWmoSJA/viewform">Send a question by March 5</a></article>
 </div>
 <div class="also"><div><h3>Weekly study group</h3><p>Planned for Fridays, 10 AM–12 PM, starting January 22.</p></div><div><h3>Practice interviews</h3><p>Mock interviews with working data scientists. Date to be announced.</p></div><div><h3>Last semester</h3><p>An Etsy speaker, a résumé workshop and an APS talk with WIDSS.</p></div></div>
 </div></section>
@@ -151,6 +151,7 @@ const n=ev.find(e=>day(e[0])>=today);
 if(n)document.querySelector('#next .in').innerHTML=`<b>Next up:</b><a href="${n[2]}">${n[1]}</a><span>${day(n[0]).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}</span>`;
 document.querySelectorAll('#net li').forEach(l=>{if(day(l.dataset.d)<today)l.classList.add('past')});
 if(today>day('2027-01-08'))document.getElementById('ask').remove();
+if(today>day('2027-03-05'))document.getElementById('ask2').remove();
 if(today>day('2027-01-15'))document.querySelectorAll('.credit').forEach(e=>e.remove());
 const art=['..k..........k..','..kk........kk..','..kkk......kkk..','...krrrrrrrrk...','..rrrrrrrrrrrr..','k.rkkkkrrkkkkr.k','kkrkwkkkkkwkkrkk','kkrkkkkrrkkkkrkk','.krkkkkrrkkkkrk.','..rrrrrrrrrrrr..','..rprrkkkkrrpr..','..rrrddddddrrr..','...rrddddddrr...','...kkk....kkk...','...kkk....kkk...'],col={k:'#140406',r:'#ff2d3a',d:'#c4121f',w:'#fff',p:'#ff8a92'};
 document.getElementById('px').innerHTML='<svg viewBox="0 0 16 15" shape-rendering="crispEdges">'+art.map((r,y)=>[...r].map((k,i)=>col[k]?`<rect x="${i}" y="${y}" width="1" height="1" fill="${col[k]}"/>`:'').join('')).join('')+'</svg>';
