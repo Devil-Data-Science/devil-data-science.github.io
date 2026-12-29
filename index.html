@@ -51,9 +51,8 @@ h3{font-weight:700;font-size:20px;line-height:1.25}a{color:inherit}ul,ol{list-st
 <div class="next" id="next"><div class="in"><b>Spring 2027:</b><span>two industry talks, six workshops and a club project you help choose.</span></div></div>
 
 <style>
-.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}@media(max-width:760px){.now{grid-template-columns:minmax(0,1fr)}}
+.now{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:36px}
 .now li{background:var(--coal);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}.now .pic{aspect-ratio:16/7;width:100%;object-fit:cover}
-.now .fair{background:url(img/mascot.webp) 50% 8%/auto 165% no-repeat var(--deep)}
 .now .txt{padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:8px;flex:1}.now .when{font-weight:700;color:#ff6a74}.now h3{font-size:clamp(24px,2.5vw,29px);font-weight:900;letter-spacing:-.02em}.now p{color:var(--soft)}.now .when+h3{margin:0}
 .now .go{margin-top:auto;padding-top:14px;align-items:center;gap:10px 20px}.now .go a:not(.btn){font-weight:700;text-underline-offset:4px;line-height:44px}
 </style>
@@ -62,7 +61,6 @@ h3{font-weight:700;font-size:20px;line-height:1.25}a{color:inherit}ul,ol{list-st
 <li id="nMk"><img class="pic" src="img/globe-city.webp" alt="" width="800" height="450"><div class="txt"><p class="when">Apply by January 16</p><h3>Marketing Officer</h3><p>Two spots: a Content Creator and a Social Media Manager. If you know what makes people stop scrolling, we want you. No data science background needed.</p><div class="go"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScmoHnJm3HCG5veKg1ImJivdgT-nMIIxyDUlHLvAsbCpsx2NA/viewform">Apply for marketing</a><a href="https://docs.google.com/document/d/1Jj-D54aWVrlW8Wp_PMa0PeNu7nw7wAZnKihSFc3M4Mo/edit?usp=sharing">Read about both roles</a></div></div></li>
 <li><img class="pic" src="img/map-close.webp" alt="" width="800" height="450"><div class="txt"><p class="when">Applications open</p><h3>Technical Skillset Officer</h3><p>Like coding and helping people learn? Lead our hands-on workshops, from GitHub basics to a first neural network.</p><div class="go"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd7RZDLPm7-dAIPxYvz5c2AcDx-h-if3vGKRgnfGiT6HV1ybw/viewform">Apply for technical</a></div></div></li>
 <li><img class="pic" src="img/globe-dark.webp" alt="" width="800" height="450"><div class="txt"><p class="when">Volunteers welcome all spring</p><h3>Undergraduate research</h3><p>Work with an ASU life sciences lab on computer vision or 3D flight data. No experience needed.<span class="credit"> Want research credit? That's only possible through January 15.</span></p><div class="go"><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScuLgJW-hx2W3fRmmDIHg2WOozMLdRAJ-Psht5NlxRUlO7VdQ/viewform">Research interest form</a><a href="#research">See the projects</a></div></div></li>
-<li id="nFair"><div class="pic fair"></div><div class="txt"><p class="when">Week of January 18</p><h3>Spring club fair</h3><p>Come say hi at our table, meet the officers and find out what we're building this semester. Exact day, time and spot will be posted on Discord.</p><div class="go"><a class="btn" href="https://discord.gg/Q7ZScqA9YM">Get updates on Discord</a></div></div></li>
 </ul></div></section>
 
 <style>
@@ -155,7 +153,6 @@ document.querySelectorAll('#net li').forEach(l=>{if(day(l.dataset.d)<today)l.cla
 if(today>day('2027-01-08'))document.getElementById('ask').remove();
 if(today>day('2027-01-16'))['mk','nMk'].forEach(i=>document.getElementById(i).remove());
 if(today>day('2027-01-15'))document.querySelectorAll('.credit').forEach(e=>e.remove());
-if(today>day('2027-01-22'))document.getElementById('nFair').remove();
 const art=['..k..........k..','..kk........kk..','..kkk......kkk..','...krrrrrrrrk...','..rrrrrrrrrrrr..','k.rkkkkrrkkkkr.k','kkrkwkkkkkwkkrkk','kkrkkkkrrkkkkrkk','.krkkkkrrkkkkrk.','..rrrrrrrrrrrr..','..rprrkkkkrrpr..','..rrrddddddrrr..','...rrddddddrr...','...kkk....kkk...','...kkk....kkk...'],col={k:'#140406',r:'#ff2d3a',d:'#c4121f',w:'#fff',p:'#ff8a92'};
 document.getElementById('px').innerHTML='<svg viewBox="0 0 16 15" shape-rendering="crispEdges">'+art.map((r,y)=>[...r].map((k,i)=>col[k]?`<rect x="${i}" y="${y}" width="1" height="1" fill="${col[k]}"/>`:'').join('')).join('')+'</svg>';
 }</script></body></html>
