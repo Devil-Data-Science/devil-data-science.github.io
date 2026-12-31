@@ -102,15 +102,15 @@ h3{font-weight:700;font-size:20px;line-height:1.25}a{color:inherit}ul,ol{list-st
 </div></section>
 
 <style>
-.net{position:relative;margin-top:44px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:16px}
+.net{position:relative;margin-top:44px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:16px}
 .net::before{content:"";position:absolute;left:0;right:0;top:17px;height:6px;background:var(--red)}
 .net li{position:relative}.net i{display:block;width:40px;height:40px;border-radius:50%;background:var(--red);border:6px solid #140406;margin-bottom:16px;position:relative}
 .net .vote i{background:#fff}.net time{display:block;font-weight:900;font-size:24px;letter-spacing:-.02em;line-height:1.1}.net h3{font-size:17px;margin-top:8px}.net p{font-size:15px;color:#4a3a3c;margin-top:6px;line-height:1.45}
-@media(max-width:980px){.net{grid-template-columns:minmax(0,1fr);gap:26px}.net::before{left:17px;right:auto;top:6px;bottom:30px;width:6px;height:auto}.net li{padding-left:62px}.net i{position:absolute;left:0;top:-4px}.net h3{font-size:19px;margin-top:2px}.net p{font-size:16px;margin-top:4px}}
+@media(max-width:1160px){.net{grid-template-columns:minmax(0,1fr);gap:26px}.net::before{left:17px;right:auto;top:6px;bottom:30px;width:6px;height:auto}.net li{padding-left:62px}.net i{position:absolute;left:0;top:-4px}.net h3{font-size:19px;margin-top:2px}.net p{font-size:16px;margin-top:4px}}
 .past{opacity:.45}
 </style>
 <section class="band white" id="workshops"><div class="in"><h2>Start with zero code. Finish with a neural network.</h2>
-<p class="lead">Six beginner-friendly workshops plus a project kickoff night. Each workshop adds one layer to a project built on real satellite data. Come to one or all of them. Thursdays, 5:30–7 PM at ASU Tempe, rooms to be announced. Bring a laptop.</p>
+<p class="lead">Seven beginner-friendly workshops plus a project kickoff night. Most of them add a layer to a project built on real satellite data. Come to one or all of them. Thursdays, 5:30–7 PM at ASU Tempe, rooms to be announced. Bring a laptop.</p>
 <ol class="net" id="net">
 <li data-d="2027-01-28"><i></i><time datetime="2027-01-28">Jan 28</time><h3>GitHub 101</h3><p>Make your first repo and merge your first pull request.</p></li>
 <li data-d="2027-02-11"><i></i><time datetime="2027-02-11">Feb 11</time><h3>Google Colab 101</h3><p>Run Python in your browser with nothing to install.</p></li>
@@ -118,7 +118,8 @@ h3{font-weight:700;font-size:20px;line-height:1.25}a{color:inherit}ul,ol{list-st
 <li data-d="2027-03-04"><i></i><time datetime="2027-03-04">Mar 4</time><h3>Python with satellite data</h3><p>Go from raw data to your first insights.</p></li>
 <li data-d="2027-03-25"><i></i><time datetime="2027-03-25">Mar 25</time><h3>Data visualization</h3><p>Turn your results into a dashboard.</p></li>
 <li data-d="2027-04-08"><i></i><time datetime="2027-04-08">Apr 8</time><h3>Intro to machine learning</h3><p>Train a simple model to spot what looks unusual.</p></li>
-<li data-d="2027-04-22"><i></i><time datetime="2027-04-22">Apr 22</time><h3>First neural network</h3><p>Open the black box and build one yourself.</p></li>
+<li data-d="2027-04-22"><i></i><time datetime="2027-04-22">Apr 22</time><h3>Neural networks with AIS</h3><p>Build a digit reader with our co-host, The AI Society.</p></li>
+<li data-d="2027-04-29"><i></i><time datetime="2027-04-29">Apr 29</time><h3>First neural network</h3><p>Missed Apr 22? Open the black box and build one yourself.</p></li>
 </ol></div></section>
 
 <style>
@@ -191,7 +192,7 @@ footer{padding:28px max(5vw,18px) 40px;background:#070404;color:#b9a9ab;font-siz
 
 <script>{
 const now=new Date(),day=s=>{const[y,m,d]=s.split('-');return new Date(y,m-1,d)},today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-const ev=[['2027-01-28','GitHub 101 workshop','#workshops'],['2027-02-11','Google Colab 101 workshop','#workshops'],['2027-02-18','Inside Palantir talk','#speakers'],['2027-02-25','Project kickoff night','#workshops'],['2027-03-04','Python with satellite data workshop','#workshops'],['2027-03-25','Data visualization workshop','#workshops'],['2027-04-01','Lockheed Martin talk','#speakers'],['2027-04-08','Intro to machine learning workshop','#workshops'],['2027-04-22','First neural network workshop','#workshops']];
+const ev=[['2027-01-28','GitHub 101 workshop','#workshops'],['2027-02-11','Google Colab 101 workshop','#workshops'],['2027-02-18','Inside Palantir talk','#speakers'],['2027-02-25','Project kickoff night','#workshops'],['2027-03-04','Python with satellite data workshop','#workshops'],['2027-03-25','Data visualization workshop','#workshops'],['2027-04-01','Lockheed Martin talk','#speakers'],['2027-04-08','Intro to machine learning workshop','#workshops'],['2027-04-22','Neural network workshop with AIS','#workshops'],['2027-04-29','First neural network workshop','#workshops']];
 const n=ev.find(e=>day(e[0])>=today);
 if(n)document.querySelector('#next .in').innerHTML=`<b>Next up:</b> <a href="${n[2]}">${n[1]}</a> <span>${day(n[0]).toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'})}</span>`;
 document.querySelectorAll('#net li').forEach(l=>{if(day(l.dataset.d)<today)l.classList.add('past')});
